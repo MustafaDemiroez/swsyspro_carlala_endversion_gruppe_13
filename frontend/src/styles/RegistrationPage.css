@@ -1,0 +1,143 @@
+.registration-container {
+    display: flex;
+    height: 100vh;
+    background-color: #f5eedb;
+}
+
+.logo-box {
+    flex: 1;
+      background-color: #f5eedb;
+      color: black;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 40px;
+      text-align: center;
+}
+
+.bigLogo {
+    width: 500px;
+    height: 500px;
+}
+
+.logo-box h2 {
+    color: black;
+    padding: 0 50px;
+}
+
+.registration-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 40px;
+    margin-top: 5%;
+    margin-right: 20%;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 470px;
+    height: 60vh;
+}
+
+.registration-title {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.registration-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 100%;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #34495e;
+}
+
+.form-group input {
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #d0dff7;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 36px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #4085f0;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.registration-button {
+    background-color: #3e89a8;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.registration-button:hover {
+    background-color: #2f6f99;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #4085f0;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.form-group input:focus {
+    border-color: #4085f0;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(64, 133, 240, 0.2);
+}
+
+.password-group,
+.registration-button,
+.login-link {
+    grid-column: span 2;
+}

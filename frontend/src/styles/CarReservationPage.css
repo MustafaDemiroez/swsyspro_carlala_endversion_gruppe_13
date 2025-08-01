@@ -1,0 +1,207 @@
+/* Auto-Karte (car-card) */
+.car-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    gap: 24px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.car-card-content {
+  display: flex;
+  gap: 20px;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Auto-Info */
+.car-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.car-info h3 {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+.car-info p {
+    margin: 4px 0;
+    font-size: 15px;
+    color: #555;
+}
+
+/* Button-Gruppe */
+.button-group {
+    margin-top: 16px;
+    display: flex;
+    gap: 12px;
+    padding-top: 10px;
+    justify-content: center;
+}
+
+/* Reservieren-Button */
+.button {
+    padding: 10px 22px;
+    background-color: #3e89a8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #3e6475;
+}
+
+.reserve-car-button {
+    padding: 12px;
+}
+
+/* Löschen-Button */
+.delete-car-button {
+    padding: 12px;
+    background-color: #dc3545;
+    transition: background-color 0.3s ease;
+}
+
+.delete-car-button:hover {
+    background-color: #b52a37;
+}
+
+/* Neuer Filter-Button (Filter anwenden) */
+.filter-panel button.add-car-button {
+    background-color: #3e89a8; /* Blau statt Grün für Filter */
+    margin-top: 16px;
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    color: white;
+    width: 100%;
+}
+
+.filter-panel button.add-car-button:hover {
+    background-color: #3e6475;
+}
+
+/* Für den Mitarbeiter-Button "Fahrzeug hinzufügen" wieder grün */
+.filter-panel button.add-car-button + button.add-car-button {
+    background-color: #28a745;
+}
+
+.filter-panel button.add-car-button + button.add-car-button:hover {
+    background-color: #218838;
+}
+
+.car-reservation-container {
+    display: flex;
+    height: 100vh; /* Volle Höhe des Viewports */
+    padding: 20px;
+    background-color: #f4eddd;
+    font-family: Arial, sans-serif;
+    overflow: hidden; /* Damit keine Scrollbars außerhalb entstehen */
+}
+
+/* Filterpanel fixieren */
+.filter-panel {
+    position: sticky;  /* oder fixed, wenn du willst, dass es beim Scrollen immer sichtbar bleibt */
+    top: 20px;         /* Abstand vom oberen Viewportrand */
+    width: 280px;      /* fixe Breite passend zum Inhalt */
+    height: calc(90vh - 50px); /* volle Höhe minus Padding */
+    background-color: #ebdbb5;
+    padding: 20px;
+    border-radius: 12px;
+    margin-right: 24px;
+    overflow-y: auto;  /* Falls Filter-Inhalt zu groß ist, scrollbar */
+    flex-shrink: 0;    /* verhindert, dass die Breite schrumpft */
+}
+
+.filter-panel label {
+    padding: 5px 0px;
+}
+
+.filter-panel h2 {
+    color: black;
+}
+/* Auto-Liste rechts daneben */
+.car-list {
+    flex: 1;
+    height: calc(100vh - 40px); /* damit volle Höhe bleibt */
+    overflow-y: auto;           /* Scrollbar nur in der Liste */
+}
+
+.car-scroll-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.car-reservation-container {
+    height: 90vh;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0;
+    gap: 16px;
+}
+
+.spinner-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    object-fit: cover;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.car-image {
+  margin-top: 35px;
+  max-width: 150px;
+  max-height: 150px;
+  object-fit: contain;
+  height: auto;
+  width: auto;
+}
+
+.car-card-content {
+  display: flex;
+  gap: 20px;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

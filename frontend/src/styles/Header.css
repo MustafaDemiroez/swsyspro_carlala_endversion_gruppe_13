@@ -1,0 +1,47 @@
+.main-header {
+    background-color: #f5f8fc;
+    border-bottom: 1px solid #d0dff7;
+    padding: 12px 24px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #3e89a8;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #2c6ed5;
+}
+
+.smallIcon {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 50%; /* macht das Bild rund */
+}

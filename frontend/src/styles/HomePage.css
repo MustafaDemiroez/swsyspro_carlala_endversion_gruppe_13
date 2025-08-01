@@ -1,0 +1,116 @@
+.homepage-container {
+    height: 100%;
+    top-padding: 40px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 16px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    color: #4b5c6b;
+    margin-bottom: 24px;
+}
+
+.cta-button {
+    background-color: #3e89a8;
+    color: white;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    width: 252px;
+    margin: 20px 40px 0 40px;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #2f6f99;
+}
+
+.features-section h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-top: 0px;
+    margin-bottom: 32px;
+}
+
+.features-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    background-color: #f5f8fc;
+    padding: 24px;
+    border-radius: 12px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.feature-box h3 {
+    font-size: 20px;
+    color: #3e89a8;
+    margin-bottom: 8px;
+}
+
+.feature-box p {
+    font-size: 14px;
+    color: #4b5c6b;
+}
+
+
+.tarif-link {
+    color: #3e89a8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.tarif-link:hover {
+    text-decoration: underline;
+}
+
+.WaveDivider {
+    height: 333.33px;
+    width: 99.5vw;
+}
+
+.bg-hell {
+    background-color: #fff;
+}
+
+.bg-dunkel {
+    background-color: #f5eedb;
+    flex-grow: 1;
+}
+
+.tarif-link-wrapper {
+    padding-left: 25%;
+}
+
+/* Falls du möchtest, dass der Button dort auch schön aussieht und nicht zu breit */
+.tarif-link-wrapper .cta-button {
+    width: auto;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}

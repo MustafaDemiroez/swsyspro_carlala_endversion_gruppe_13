@@ -1,0 +1,185 @@
+.plans-container {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f5eedb;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.plans-title {
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.plans-subtitle {
+    font-size: 16px;
+    color: #4b5c6b;
+    margin-bottom: 40px;
+}
+
+.plans-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.plan-card {
+    background-color: #f5f8fc;
+    border-radius: 12px;
+    padding: 24px;
+    width: 300px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.plan-card h2 {
+    font-size: 20px;
+    color: #3e89a8;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 16px;
+}
+
+.plan-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.plan-card li {
+    margin: 8px 0;
+    color: #4b5c6b;
+}
+
+.plan-card button {
+    background-color: #4085f0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.plan-card button:hover {
+    background-color: #336ed1;
+}
+
+/* --------- Admin Bereich --------- */
+
+.plans-admin-section {
+    margin-top: 50px;
+    background-color: #ededed;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.plans-admin-section h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.plans-admin-section p {
+    color: #4b5c6b;
+    margin-bottom: 20px;
+}
+
+.admin-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.admin-button {
+    background-color: #3e89a8;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.admin-button.create:hover {
+    background-color: #2f6f99;
+}
+
+.admin-button.delete {
+    background-color: #f04747;
+}
+
+.admin-button.delete:hover {
+    background-color: #c73232;
+}
+
+.admin-form {
+    margin-top: 30px;
+    background: #f5f8fc;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    align-items: start;
+}
+
+.admin-form input, .admin-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.admin-form button {
+    margin-top: 10px;
+}
+
+.plan-card button.plan-select-button {
+    background-color: #3e89a8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.plan-card button.plan-select-button:hover {
+    background-color: #2f6f99;
+}
+
+.plan-card button.plan-select-button:disabled {
+    background-color: #95b9f2;
+    cursor: not-allowed;
+}
+
+.admin-form h4 {
+    grid-column: 1 / -1;
+}
+
+.admin-form p {
+    grid-column: 1 / -1;
+}
+
+.admin-form button {
+    grid-column: 1 / -1;
+}
